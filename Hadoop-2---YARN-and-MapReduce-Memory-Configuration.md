@@ -34,5 +34,11 @@ It represents a collection of physical resources(CPU,RAM) that tasks(map and red
 If JVM Perm Gen is bigger than container the task is killed.
 
 
+Container minimum memory allocation
 
+`yarn.scheduler.minimum-allocation-mb`
+
+Container maximum memory allocation
+
+`yarn.scheduler.maximum-allocation-mb`
  
