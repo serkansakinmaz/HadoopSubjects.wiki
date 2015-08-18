@@ -14,4 +14,5 @@ JVM Heap Size is memory allocation for map and reduce processes . This configura
 `mapreduce.map.java.opts`
 
 
+In general , reduce memory size is set two times of map memory size and JVM heap size is set %75,%80 of JVM Perm Gen memory size
 
