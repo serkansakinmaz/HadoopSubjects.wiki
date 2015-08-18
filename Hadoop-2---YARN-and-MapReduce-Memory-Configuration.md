@@ -26,4 +26,6 @@ JVM Perm Gen = JVM Heap Size + stack + class definitions
 
 `mapreduce.reduce.memory.mb`
 
+### Container
 
+It represents a memory resource(CPU,RAM) that map and reduces are processing . There can ben one or more containers in per nodes . 
