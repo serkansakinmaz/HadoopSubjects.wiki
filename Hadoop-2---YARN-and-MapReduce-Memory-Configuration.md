@@ -28,4 +28,11 @@ JVM Perm Gen = JVM Heap Size + stack + class definitions
 
 ### Container
 
-It represents a memory resource(CPU,RAM) that tasks(map and reduces) are processed . There can ben one or more containers in per nodes . 
+It represents a collection of physical resources(CPU,RAM) that tasks(map and reduces) are processed . There can ben one or more containers in per nodes . 
+
+
+If JVM Perm Gen is bigger than container the task is killed.
+
+
+
+ 
