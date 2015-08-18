@@ -10,6 +10,7 @@ Let's talk about some terms
 JVM Heap Size is memory allocation for map and reduce processes . This configuration is set java virtual machine heap size . 
 
 `mapreduce.reduce.java.opts`
+
 `mapreduce.map.java.opts`
 
 
