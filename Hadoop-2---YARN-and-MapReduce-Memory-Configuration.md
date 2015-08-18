@@ -47,3 +47,8 @@ Container maximum memory allocation
 ### Maximum Memory
 
 Maximum memory limit for the cluster. For example your machine has 48 GB RAM and maximum memory can be set 40 gb . Because you should set some of memory(8 GB) for other processes (operating system processes)
+
+yarn.nodemanager.resource.memory-mb
+
+
+Suppose that you set 40 gb for maximum memory and 1 gb for minimum container memory , ResourceManager can request 40 containers for hadoop jobs . However if we set 1 GB for `mapreduce.map.memory.mb`  , 2 GB for `mapreduce.reduce.memory.mb`  , hadoop system can submit 40 maps or 20 reduces . 
