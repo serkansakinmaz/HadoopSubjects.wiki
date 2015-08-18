@@ -80,5 +80,8 @@ map task virtual memory limit **2150.4** mb
 
 reduce task memory limit **3225.6** mb
 
+When hadoop map and reduce processes are running , if container memory is bigger than virtual memory limits the tasks are killed. 
+
+
 
 
