@@ -18,8 +18,12 @@ In general , reduce memory size is set two times of map memory size and JVM heap
 
 ### JVM Perm Gen
 
-JVM Perm Gen is a total memory value of map and reduce processes. JVM Perm Gen = JVM Heap Size + stack + class definitions
+JVM Perm Gen is a total memory value of map and reduce processes. 
 
+JVM Perm Gen = JVM Heap Size + stack + class definitions
 
+`mapreduce.map.memory.mb`
+
+`mapreduce.reduce.memory.mb`
 
 
