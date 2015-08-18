@@ -46,4 +46,4 @@ Container maximum memory allocation
 
 ### Maximum Memory
 
-Maximum memory limit for the cluster. For example your machine has 48 GB RAM and 
+Maximum memory limit for the cluster. For example your machine has 48 GB RAM and maximum memory can be set 40 gb . Because you should set some of memory(8 GB) for other processes (operating system processes)
