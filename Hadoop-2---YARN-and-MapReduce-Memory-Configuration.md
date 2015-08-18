@@ -83,5 +83,6 @@ reduce task memory limit **3225.6** mb
 When hadoop map and reduce processes are running , if container memory is bigger than virtual memory limits the tasks are killed. 
 
 
+### Some Advices 
 
-
+Is recommended to open 1-2 container for per disk or core . For example  you have 12 core and 12 disk . You can set 20 container for this system 
