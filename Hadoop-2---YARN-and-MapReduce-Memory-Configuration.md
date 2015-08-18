@@ -52,3 +52,33 @@ yarn.nodemanager.resource.memory-mb
 
 
 Suppose that you set 40 gb for maximum memory and 1 gb for minimum container memory , ResourceManager can request 40 containers for hadoop jobs . However if we set 1 GB for `mapreduce.map.memory.mb`  , 2 GB for `mapreduce.reduce.memory.mb`  , hadoop system can submit 40 maps or 20 reduces . 
+
+### Virtual Memory
+
+In hadoop ecosystem  each task get virtual memory for submitting map and reduce processes. Default value is 2.1 GB
+
+If memory value of the task is bigger than virtual memory , the task is killed . 
+
+
+Example 
+
+`mapreduce.reduce.java.opts = -Xmx1G`
+
+`mapreduce.map.java.opts = -Xmx512`
+
+`mapreduce.map.memory.mb = 1024`
+
+`mapreduce.reduce.memory.mb = 1536`
+
+`yarn.nodemanager.resource.memory-mb =10240`
+
+`yarn.scheduler.minimum-allocation-mb = 1024`
+
+If we set virtual memory value to 2.1 , there are some limits for map and reduce processes
+
+map task virtual memory limit **2150.4** mb
+
+reduce task memory limit **3225.6** mb
+
+
+
